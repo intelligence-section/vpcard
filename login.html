@@ -26,7 +26,7 @@ button:disabled{opacity:.6;cursor:wait}
 </main>
 <script>
 const WEB_APP_URL='https://script.google.com/macros/s/AKfycbyx8smVvvVD8n0DTGKe0pBZHLVeZD2yIbwZniG7JQzXQ5iTbDzrFc6iapYIxdelliEs/exec';
-const HOME={admin:'visitor-card-app.html',student:'visitor-card-student.html',family:'visitor-card-family.html'};
+const HOME={admin:'admin-users.html',student:'visitor-card-student.html',family:'visitor-card-family.html'};
 const $=id=>document.getElementById(id);
 function goHome(S){location.replace(HOME[S.role]||'login.html')}
 try{const S=JSON.parse(sessionStorage.getItem('vp_sess')||'null');if(S&&S.token&&HOME[S.role]&&(!S.exp||Date.now()<S.exp))goHome(S)}catch(e){}
